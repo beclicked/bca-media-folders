@@ -1,6 +1,24 @@
-# BCA Media Folders
+# Zelvo Folders
 
-Extension WordPress maison de Be Clicked Agency : ranger la médiathèque dans des dossiers, simplement.
+Extension WordPress de la gamme Zelvo, éditée par Be Clicked Agency : ranger la médiathèque dans des dossiers, simplement.
+
+Anciennement **BCA Media Folders** (renommée en version 1.1.0, décembre 2026).
+
+## Identifiants techniques à ne jamais changer
+
+Le nom affiché a changé, les identifiants techniques non. Les modifier casserait les mises à jour ou effacerait le rangement des clients.
+
+| Élément | Valeur conservée |
+|---|---|
+| Dossier et fichier principal (slug) | `bca-media-folders` / `bca-media-folders.php` |
+| Text domain | `bca-media-folders` |
+| Update URI | `https://github.com/beclicked/bca-media-folders` |
+| Taxonomie des dossiers | `bcamf_folder` |
+| API REST | `bcamf/v1` |
+| Préfixe des constantes et classes | `BCAMF_` |
+| Archive de release | `bca-media-folders.zip` |
+| Filtre de capacité | `bcamf_capability` |
+| Jeton GitHub (dépôt privé) | `BCA_GITHUB_TOKEN`, commun aux extensions BCA |
 
 ## Principe
 

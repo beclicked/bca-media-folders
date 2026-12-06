@@ -1,5 +1,5 @@
 /**
- * BCA Media Folders : fenêtre de sélection des médias et uploads.
+ * Zelvo Folders : fenêtre de sélection des médias et uploads.
  *
  * 1. Chaque upload part dans le dossier courant (window.BCAMF.currentFolder).
  * 2. Un filtre « Dossier » est ajouté à la barre d'outils de toute fenêtre de
