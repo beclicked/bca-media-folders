@@ -78,3 +78,11 @@ Le workflow `.github/workflows/release.yml` vérifie la cohérence des versions,
 - [ ] Gutenberg : bloc Image et image mise en avant
 - [ ] Détail d'un média : changer le dossier, compteurs mis à jour
 - [ ] Compte « Auteur » : ne peut ranger que ses propres médias
+
+## Page de téléchargement sur getzelvo.com (à construire avec le site de la gamme)
+
+Décision d'Eric (décembre 2026) : le téléchargement gratuit passe par un formulaire Fluent Forms sur getzelvo.com/folders/.
+
+- Prénom et e-mail obligatoires : le lien de téléchargement est envoyé par e-mail, le contact arrive dans FluentCRM avec l'étiquette « Zelvo Folders téléchargé ».
+- Case séparée et facultative « Je veux recevoir les nouveautés de la gamme Zelvo » : le téléchargement ne dépend jamais de l'inscription aux nouveautés (RGPD).
+- Le dépôt reste public : les sites trouvent leurs mises à jour sans jeton.
