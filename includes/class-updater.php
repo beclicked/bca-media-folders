@@ -20,7 +20,7 @@ defined( 'ABSPATH' ) || exit;
 final class BCAMF_Updater {
 
 	const SLUG       = 'bca-media-folders';
-	const HOMEPAGE   = 'https://beclicked.agency/bca-media-folders/';
+	const HOMEPAGE   = 'https://getzelvo.com/folders/';
 	const ASSET_NAME = 'bca-media-folders.zip';
 	const CACHE_KEY  = 'bcamf_release';
 	const CACHE_TTL  = HOUR_IN_SECONDS;
@@ -154,7 +154,7 @@ final class BCAMF_Updater {
 			: '<p>' . esc_html__( 'Améliorations et corrections.', 'bca-media-folders' ) . '</p>';
 
 		return (object) array(
-			'name'          => 'BCA Media Folders',
+			'name'          => 'Zelvo Folders',
 			'slug'          => self::SLUG,
 			'version'       => $release ? $release['version'] : BCAMF_VERSION,
 			'author'        => '<a href="https://beclicked.agency">Be Clicked Agency</a>',
@@ -225,7 +225,7 @@ final class BCAMF_Updater {
 			return $desired;
 		}
 
-		return new WP_Error( 'bcamf_update', __( 'Impossible de préparer la mise à jour de BCA Media Folders.', 'bca-media-folders' ) );
+		return new WP_Error( 'bcamf_update', __( 'Impossible de préparer la mise à jour de Zelvo Folders.', 'bca-media-folders' ) );
 	}
 
 	public static function flush( $upgrader, $options ): void {

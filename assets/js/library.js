@@ -1,5 +1,5 @@
 /**
- * BCA Media Folders : arborescence latérale de la page Médias.
+ * Zelvo Folders : arborescence latérale de la page Médias.
  *
  * Fonctionne en vue grille (filtrage instantané) et en vue liste (rechargement de page).
  * Convention : 0 = tous les médias, -1 = non classés, >0 = un dossier.
